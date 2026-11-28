@@ -7,6 +7,7 @@
   --text-muted: rgba(13, 92, 99, 0.75);
   
   --accent-color: #44a1a0; 
+  --accent-aqua: #78cdd7;
   --border-light: rgba(13, 92, 99, 0.2); 
   
   --font-heading: 'Playfair Display', serif;
@@ -58,7 +59,7 @@ body {
   background: var(--main-theme);
   border-radius: 40px; 
   overflow: hidden; 
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); 
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6); 
 }
 
 .welcome-panel {
@@ -175,7 +176,7 @@ label {
 
 .password-field:focus-within {
   border-color: var(--accent-color);
-  background: rgba(13, 92, 99, 0.1);
+  background: rgba(13, 92, 99, 0.08);
   box-shadow: 0 0 0 4px rgba(68, 161, 160, 0.2); 
 }
 
@@ -450,8 +451,8 @@ label {
 
 .hero-btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 0 40px rgba(120, 205, 215, 0.9);
-  background-color: #78cdd7; 
+  box-shadow: 0 0 40px var(--accent-aqua);
+  background-color: var(--accent-aqua); 
 }
 
 @keyframes fadeIn {
