@@ -427,11 +427,11 @@ label {
 }
 
 .hero-subtitle {
-  color: var(--main-theme);
+  color: #ffffff;
   font-size: clamp(14px, 2vw, 18px);
   max-width: 500px;
   margin: 20px auto 30px;
-  opacity: 0.85;
+  opacity: 0.95;
 }
 
 .hero-btn {
@@ -450,7 +450,7 @@ label {
 
 .hero-btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 0 35px rgba(245, 232, 221, 0.8);
+  box-shadow: 0 0 40px rgba(120, 205, 215, 0.9);
   background-color: #78cdd7; 
 }
 
