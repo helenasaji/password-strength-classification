@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
 
 :root {
-  --bg-page: #0d5c63; 
+  --bg-page: #031417; 
   --main-theme: #f5e8dd; 
   --text-white: #0d5c63; 
   --text-muted: rgba(13, 92, 99, 0.75);
@@ -29,18 +29,13 @@ html, body {
 }
 
 body {
-  background-image:
+  background-image: 
     radial-gradient(
-      ellipse 55% 38% at 50% 30%,
-      rgba(68, 161, 160, 0.20) 0%,
-      rgba(68, 161, 160, 0.10) 40%,
-      transparent 75%
-    ),
-    radial-gradient(
-      ellipse 45% 35% at 85% 85%,
-      rgba(120, 205, 215, 0.07) 0%,
-      transparent 75%
+      circle at 50% 20%, 
+      rgba(13, 92, 99, 0.45) 0%, 
+      rgba(3, 20, 23, 0.95) 70%
     );
+  background-attachment: fixed;
   background-repeat: no-repeat;
 }
 
@@ -63,10 +58,9 @@ body {
   background: var(--main-theme);
   border-radius: 40px; 
   overflow: hidden; 
-  box-shadow: 0 25px 50px -12px rgba(13, 92, 99, 0.5); 
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); 
 }
 
-/* Left panel */
 .welcome-panel {
   position: relative;
   flex: 1.1; 
@@ -126,12 +120,10 @@ body {
   filter: drop-shadow(0 15px 15px rgba(13, 92, 99, 0.4)); 
 }
 
-/* Right panel */
 .form-panel {
   flex: 0.9;
   padding: 45px 45px;
   display: flex;
-  flex-direction: flex-start;
   flex-direction: column;
   justify-content: center;
 }
@@ -268,6 +260,7 @@ label {
   font-size: 13px;
   text-align: right;
 }
+
 .password-checklist-container {
   margin-bottom: 25px;
   text-align: left;
@@ -359,6 +352,7 @@ label {
   font-size: 14px;
   transition: all 0.3s ease;
 }
+
 #feedback-text {
   margin: 0;
   font-size: 12px;
@@ -402,7 +396,6 @@ label {
   font-weight: 600;
 }
 
-/* --- landing page --- */
 .hero-splash {
   height: 100vh;
   width: 100%;
@@ -492,21 +485,5 @@ label {
   }
   .form-panel {
     padding: 20px 30px 35px;
-  }
-}
-
-@media (max-width: 600px) {
-  body {
-    background-image:
-      radial-gradient(
-        ellipse 85% 28% at 50% 24%,
-        rgba(68, 161, 160, 0.19) 0%,
-        transparent 75%
-      ),
-      radial-gradient(
-        ellipse 75% 30% at 50% 85%,
-        rgba(120, 205, 215, 0.06) 0%,
-        transparent 75%
-      );
   }
 }
