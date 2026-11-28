@@ -3,13 +3,12 @@
 :root {
   --bg-page: #031417; 
   --main-theme: #f5e8dd; 
-  --deep-teal: #0d5c63;
-  --text-white: #ffffff; 
-  --text-muted: rgba(255, 255, 255, 0.75);
+  --text-white: #0d5c63; 
+  --text-muted: rgba(13, 92, 99, 0.75);
   
   --accent-color: #44a1a0; 
   --accent-aqua: #78cdd7;
-  --border-light: rgba(68, 161, 160, 0.3); 
+  --border-light: rgba(13, 92, 99, 0.2); 
   
   --font-heading: 'Playfair Display', serif;
   --font-body: 'Inter', sans-serif;
@@ -57,17 +56,16 @@ body {
   width: 100%;
   max-width: 900px; 
   min-height: 520px;
-  background: var(--deep-teal);
+  background: var(--main-theme);
   border-radius: 40px; 
   overflow: hidden; 
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7); 
-  border: 1px solid var(--border-light);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6); 
 }
 
 .welcome-panel {
   position: relative;
   flex: 1.1; 
-  background-color: var(--deep-teal);
+  background-color: var(--main-theme);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -85,7 +83,7 @@ body {
   background-image: url('/static/images/pattern.webp');
   background-size: 200px; 
   background-repeat: repeat;
-  opacity: 0.15; 
+  opacity: 0.25; 
   z-index: 0; 
   pointer-events: none;
 }
@@ -98,7 +96,7 @@ body {
   bottom: 0;
   width: 120px;
   z-index: 2;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='1.5'/%3E%3C/filter%3E%3C/defs%3E%3Cpath d='M100 0 C70 15, 60 35, 80 50 C100 65, 75 85, 100 100' fill='none' stroke='rgba(120,205,215,0.3)' stroke-width='4' filter='url(%23b)' transform='translate(3, 0)'/%3E%3Cpath d='M100 0 C70 15, 60 35, 80 50 C100 65, 75 85, 100 100 Z' fill='%230d5c63'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='1.5'/%3E%3C/filter%3E%3C/defs%3E%3Cpath d='M100 0 C70 15, 60 35, 80 50 C100 65, 75 85, 100 100' fill='none' stroke='rgba(13,92,99,0.4)' stroke-width='4' filter='url(%23b)' transform='translate(3, 0)'/%3E%3Cpath d='M100 0 C70 15, 60 35, 80 50 C100 65, 75 85, 100 100 Z' fill='%23f5e8dd'/%3E%3C/svg%3E");
   background-size: 100% 100%;
   pointer-events: none;
 }
@@ -120,7 +118,7 @@ body {
   height: auto;
   pointer-events: none;
   animation: float 4s ease-in-out infinite;
-  filter: drop-shadow(0 15px 15px rgba(0, 0, 0, 0.5)); 
+  filter: drop-shadow(0 15px 15px rgba(13, 92, 99, 0.4)); 
 }
 
 .form-panel {
@@ -129,70 +127,6 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background-color: var(--main-theme);
-  color: var(--deep-teal);
-}
-
-.form-panel h1 {
-  color: var(--deep-teal);
-}
-
-.form-panel h1 .purple {
-  color: var(--accent-color); 
-}
-
-.form-panel .intro {
-  color: rgba(13, 92, 99, 0.75);
-}
-
-.form-panel label {
-  color: var(--deep-teal);
-}
-
-.form-panel .password-field {
-  background: rgba(13, 92, 99, 0.03); 
-  border: 1px solid rgba(13, 92, 99, 0.15);
-}
-
-.form-panel #pwdInput {
-  color: var(--deep-teal);
-}
-
-.form-panel #pwdInput::placeholder {
-  color: rgba(13, 92, 99, 0.4); 
-}
-
-.form-panel .input-lock {
-  color: var(--deep-teal);
-}
-
-.form-panel .eye-button {
-  color: rgba(13, 92, 99, 0.6);
-}
-
-.form-panel .eye-button:hover {
-  color: var(--deep-teal);
-}
-
-.form-panel .checklist-title {
-  color: var(--deep-teal);
-}
-
-.form-panel .password-checklist li {
-  color: rgba(13, 92, 99, 0.75); 
-}
-
-.form-panel .password-checklist li span {
-  background-color: rgba(13, 92, 99, 0.15); 
-}
-
-.form-panel .tips-panel {
-  background: rgba(13, 92, 99, 0.03); 
-  border: 1px solid rgba(13, 92, 99, 0.15);
-}
-
-.form-panel .crack-time {
-  color: var(--deep-teal);
 }
 
 h1 {
@@ -204,7 +138,7 @@ h1 {
 }
 
 h1 .purple {
-  color: var(--accent-aqua); 
+  color: var(--accent-color); 
   font-style: italic;
   font-weight: 500;
 }
@@ -223,6 +157,78 @@ label {
   color: var(--text-white);
   margin-bottom: 8px;
   text-align: left;
+}
+
+.password-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: 52px;
+  padding: 0 20px;
+  background: rgba(13, 92, 99, 0.03); 
+  border: 1px solid rgba(13, 92, 99, 0.15);
+  box-shadow: inset 0 3px 6px rgba(13, 92, 99, 0.08);
+  border-radius: 50px;
+  transition: all 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.password-field:focus-within {
+  border-color: var(--accent-color);
+  background: rgba(13, 92, 99, 0.08);
+  box-shadow: 0 0 0 4px rgba(68, 161, 160, 0.2); 
+}
+
+.input-lock {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  color: var(--text-white);
+  opacity: 0.85;
+}
+
+#pwdInput {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text-white);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+#pwdInput::placeholder {
+  color: rgba(13, 92, 99, 0.5); 
+}
+
+.eye-button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: rgba(13, 92, 99, 0.6);
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.eye-button:hover {
+  color: var(--text-white);
+}
+
+.eye-button svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
 }
 
 .strength-row {
@@ -416,7 +422,7 @@ label {
 }
 
 .hero-title .hero-highlight {
-  color: var(--accent-aqua); 
+  color: var(--accent-color); 
   font-style: italic;
   display: block;
 }
@@ -475,7 +481,7 @@ label {
     width: 100%;
     height: 75px;
     z-index: 10;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='1.5'/%3E%3C/filter%3E%3C/defs%3E%3Cpath d='M0 25 C 30 110, 70 -10, 100 50' fill='none' stroke='rgba(120,205,215,0.3)' stroke-width='4' filter='url(%23b)' transform='translate(0, 3)'/%3E%3Cpath d='M0 100 L0 25 C 30 110, 70 -10, 100 50 L100 100 Z' fill='%230d5c63'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='1.5'/%3E%3C/filter%3E%3C/defs%3E%3Cpath d='M0 25 C 30 110, 70 -10, 100 50' fill='none' stroke='rgba(13,92,99,0.4)' stroke-width='4' filter='url(%23b)' transform='translate(0, 3)'/%3E%3Cpath d='M0 100 L0 25 C 30 110, 70 -10, 100 50 L100 100 Z' fill='%23f5e8dd'/%3E%3C/svg%3E");
     background-size: 100% 100%;
   }
   .form-panel {
